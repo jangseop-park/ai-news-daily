@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-17",
+  "github_trending": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "레드팀 작업용 자율 해킹 에이전트임. 정찰부터 침투 테스트까지 여러 단계를 에이전트가 알아서 수행하며, 하루 만에 star 2.6k개가 늘어남.",
+      "description_en": "Autonomous hacking agent for red-team operations; automates multi-stage reconnaissance and penetration testing."
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "프로덕션 수준의 Agentic RAG 시스템을 단계별로 만들어 보는 실습 코스임. 검색, 에이전트 워크플로, 배포까지 실전 구성을 다룸.",
+      "description_en": "Hands-on course for building production-grade agentic RAG systems, covering retrieval, agent workflows and deployment."
+    },
+    {
+      "name": "google-research/timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "description": "Google Research가 만든 시계열 예측용 사전학습 foundation model임. 추가 학습 없이 zero-shot으로 다양한 시계열을 예측할 수 있음.",
+      "description_en": "TimesFM is a pretrained time-series foundation model from Google Research for zero-shot forecasting."
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "로보틱스용 운영체제를 표방하는 오픈소스 프로젝트임. 300개 이상 차종의 운전자 보조 시스템(ADAS)을 업그레이드해 줌.",
+      "description_en": "openpilot is an operating system for robotics that upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "name": "Zie619/n8n-workflows",
+      "url": "https://github.com/Zie619/n8n-workflows",
+      "description": "공개된 n8n 자동화 워크플로를 대량으로 모아 둔 컬렉션임. AI 에이전트·업무 자동화 템플릿을 검색해서 바로 가져다 쓸 수 있음.",
+      "description_en": "A large collection of n8n workflows gathered from public sources, including the n8n site, ready to search and reuse."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "지금 중요한 건 무엇인가? 멀티턴 인간-AI 대화에서 attention 불일치 분석",
+      "title_en": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "summary": "LLM 답변 안에서 사용자가 지금 당장 집중하는 부분을 예측하는 게 여전히 어렵다는 걸 분석한 연구임. 예측한 관심 포인트를 답변 앞쪽에 배치하면 대화 턴 수가 줄고 과제 완료율이 올라감.",
+      "summary_en": "Shows current LLMs struggle to anticipate the user's immediate focus in replies; front-loading the predicted focus reduces dialogue turns and improves task completion."
+    },
+    {
+      "title": "시행착오를 넘어: 신뢰할 수 있는 Omni-Modal 영상 생성으로의 전환",
+      "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "summary": "PixVerse-Omni를 공개함. 2K 해상도 90초 영상을 네이티브로 생성하는 첫 모델이라고 주장하며, 하나의 backbone으로 텍스트·이미지·멀티모달 레퍼런스 기반 생성과 편집을 모두 처리함.",
+      "summary_en": "Introduces PixVerse-Omni, claimed as the first model to natively generate 90-second 2K videos, with a single backbone for generation and editing from text, images and multimodal references."
+    },
+    {
+      "title": "Pull-Push Vector Quantization: 보조 loss 없이 모든 code 학습하기",
+      "title_en": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "summary": "codebook loss와 commitment loss 대신 Gaussian kernel로 reconstruction gradient를 모든 code에 전달하는 VQ 기법임. 죽는 code 없이 VQ tokenizer 학습이 좋아지고 autoregressive 이미지 생성 품질도 올라감.",
+      "summary_en": "Replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes via a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation."
+    },
+    {
+      "title": "과거와 현재의 조화: 상호보완적 On-Policy 증류 기반 스트리밍 영상 이해",
+      "title_en": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "summary": "StreamDuo 제안함. 과거 맥락을 보는 history teacher와 실시간 teacher를 하나의 student로 증류해서, 고정된 메모리 안에서 스트리밍 영상을 이해하도록 함.",
+      "summary_en": "StreamDuo distills a history teacher and a realtime teacher into one student model for streaming video understanding under fixed memory."
+    },
+    {
+      "title": "Cosmos-Latent-Policy: 비디오 foundation model은 latent 공간의 행동 정책 학습자임",
+      "title_en": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "summary": "고정된 video world model 안에 가벼운 latent gateway와 action expert를 붙여서, 영상을 생성하지 않고도 로봇을 제어하는 방식임. 시뮬레이션과 실제 로봇 모두에서 좋은 성능을 냄.",
+      "summary_en": "Adds a lightweight latent gateway and action expert to a frozen video world model, enabling efficient robot control without video generation, with strong sim and real-world results."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "Ask HN: AI로 코딩하면서 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+      "title_en": "Ask HN: How do I avoid getting dumber while coding with AI?",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "AI 덕에 생산성이 크게 올랐지만, 그 속도가 당연한 기대치가 되면서 AI 작업 로그를 대충 훑고 넘기게 된다는 주니어 개발자의 고민임. 직접 구현해 보는 시간을 따로 두는 등 역량을 지키는 방법들이 댓글로 공유됨.",
+      "summary_en": "A junior developer worries that AI-boosted productivity became the expected baseline and that skimming AI logs is eroding skills; commenters share ways to keep learning."
+    },
+    {
+      "title": "AI 시대에 WebAssembly를 다시 주목해야 하는 이유",
+      "title_en": "Recalculating how we use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "summary": "Wasm 도입의 걸림돌이던 툴체인 설정과 언어 간 연동을 이제 AI가 대신 해 줌. 동시에 AI 에이전트가 생성한 코드를 안전하게 돌릴 가벼운 sandbox로도 Wasm이 주목받는다는 내용임.",
+      "summary_en": "AI removes the toolchain and interop barriers of Wasm development, while Wasm becomes a lightweight sandbox for running agent-generated code."
+    },
+    {
+      "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
+      "title_en": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "summary": "AI가 자율적으로 작업하고 결과를 평가해서 고치는 과정을 반복하게 설계하는 '루프 엔지니어링' 원칙을 정리한 글임. 측정 가능한 목표 설정, 빠른 피드백 등 9가지 원칙을 제시함.",
+      "summary_en": "Nine principles for designing loops where AI agents autonomously work, evaluate results and revise, starting from measurable goals and fast feedback."
+    },
+    {
+      "title": "풀 리퀘스트를 없애고 장점만 남기기",
+      "title_en": "Pull requests: the good parts",
+      "url": "https://delta.dev/blog/pull-requests-the-good-parts",
+      "summary": "Zed가 만든 AI 코딩 협업 도구 Delta 팀은 오픈소스 저장소를 빼면 몇 달째 PR 없이 협업 중임. PR의 장점인 리뷰와 맥락 공유만 살리고 대기 시간은 없앤 방식을 소개함.",
+      "summary_en": "The Delta team (AI coding collaboration tool by Zed) has worked without pull requests for months, keeping review and context-sharing benefits while removing waiting overhead."
+    },
+    {
+      "title": "CI 속도를 3배 높인 방법",
+      "title_en": "How we made our CI 3x faster",
+      "url": "https://glass.ramp.com/news/how-we-made-our-ci-3x-faster",
+      "summary": "Glass 개발팀이 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 줄인 과정임. 프론트엔드만 바꾸면 약 50초 만에 모든 검사 결과를 받을 수 있게 됨.",
+      "summary_en": "Glass engineering cut full CI build time from 6 minutes to 1m50s in two months; frontend-only changes now get all checks in about 50 seconds."
+    }
+  ]
+}
