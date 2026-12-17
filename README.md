@@ -1,46 +1,47 @@
 # 📰 AI 뉴스 데일리
 
-> 마지막 업데이트: 2026-12-17
+> 마지막 업데이트: 2026-12-18
 
-# AI 뉴스 — 2026-12-17
+# AI 뉴스 — 2026-12-18
 
 ## 🔥 GitHub Trending (Python)
 
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon): 레드팀 작업용 자율 해킹 에이전트임. 정찰부터 침투 테스트까지 여러 단계를 에이전트가 알아서 수행하며, 하루 만에 star 2.6k개가 늘어남.
-- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): 프로덕션 수준의 Agentic RAG 시스템을 단계별로 만들어 보는 실습 코스임. 검색, 에이전트 워크플로, 배포까지 실전 구성을 다룸.
-- [google-research/timesfm](https://github.com/google-research/timesfm): Google Research가 만든 시계열 예측용 사전학습 foundation model임. 추가 학습 없이 zero-shot으로 다양한 시계열을 예측할 수 있음.
-- [commaai/openpilot](https://github.com/commaai/openpilot): 로보틱스용 운영체제를 표방하는 오픈소스 프로젝트임. 300개 이상 차종의 운전자 보조 시스템(ADAS)을 업그레이드해 줌.
-- [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows): 공개된 n8n 자동화 워크플로를 대량으로 모아 둔 컬렉션임. AI 에이전트·업무 자동화 템플릿을 검색해서 바로 가져다 쓸 수 있음.
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills): Google이 공식 공개한 Gemini API·SDK용 agent skill 모음임. 모델 호출이나 에이전트 연동 방법을 코딩 에이전트가 바로 참고할 수 있게 정리됨.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight): 경험에서 학습하는 AI 에이전트용 메모리 시스템임. 과거 대화와 작업 기록을 쌓아 두고 다음 행동에 반영하며, 이번 주에만 star 7.9k개가 늘어남.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): Nous Research의 오픈소스 에이전트로, 사용자와 함께 성장한다는 컨셉임. 사용할수록 skill과 기억이 쌓이는 개인 비서형 구조임.
+- [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1): 오픈소스 대규모 영상 생성 모델 Wan 시리즈의 2.1 버전임. 텍스트·이미지로 영상을 만들 수 있으며, 후속 버전인 Wan2.2도 함께 트렌딩 중임.
+- [apache/superset](https://github.com/apache/superset): Apache의 오픈소스 데이터 시각화·탐색 플랫폼임. SQL로 데이터를 탐색하고 대시보드를 만들 수 있는 BI 도구로, 꾸준히 인기 있음.
 
 ## 📄 Hugging Face Papers
 
-- [지금 중요한 건 무엇인가? 멀티턴 인간-AI 대화에서 attention 불일치 분석](https://huggingface.co/papers/2612.11568)
-  LLM 답변 안에서 사용자가 지금 당장 집중하는 부분을 예측하는 게 여전히 어렵다는 걸 분석한 연구임. 예측한 관심 포인트를 답변 앞쪽에 배치하면 대화 턴 수가 줄고 과제 완료율이 올라감.
-- [시행착오를 넘어: 신뢰할 수 있는 Omni-Modal 영상 생성으로의 전환](https://huggingface.co/papers/2612.25958)
-  PixVerse-Omni를 공개함. 2K 해상도 90초 영상을 네이티브로 생성하는 첫 모델이라고 주장하며, 하나의 backbone으로 텍스트·이미지·멀티모달 레퍼런스 기반 생성과 편집을 모두 처리함.
-- [Pull-Push Vector Quantization: 보조 loss 없이 모든 code 학습하기](https://huggingface.co/papers/2612.21769)
-  codebook loss와 commitment loss 대신 Gaussian kernel로 reconstruction gradient를 모든 code에 전달하는 VQ 기법임. 죽는 code 없이 VQ tokenizer 학습이 좋아지고 autoregressive 이미지 생성 품질도 올라감.
-- [과거와 현재의 조화: 상호보완적 On-Policy 증류 기반 스트리밍 영상 이해](https://huggingface.co/papers/2612.26075)
-  StreamDuo 제안함. 과거 맥락을 보는 history teacher와 실시간 teacher를 하나의 student로 증류해서, 고정된 메모리 안에서 스트리밍 영상을 이해하도록 함.
-- [Cosmos-Latent-Policy: 비디오 foundation model은 latent 공간의 행동 정책 학습자임](https://huggingface.co/papers/2612.23913)
-  고정된 video world model 안에 가벼운 latent gateway와 action expert를 붙여서, 영상을 생성하지 않고도 로봇을 제어하는 방식임. 시뮬레이션과 실제 로봇 모두에서 좋은 성능을 냄.
+- [BOXBOX: 장시간 성능 최적화를 위한 재귀적 harness 자기개선](https://huggingface.co/papers/2611.09218)
+  정답이 없는 열린 과제에서 에이전트 harness를 스스로 계속 개선하는 방법임. 기존 오프라인 harness 최적화는 정답 레퍼런스가 필요했는데, BOXBOX는 장시간 실행 중 나온 trajectory와 피드백으로 harness를 재귀적으로 고침.
+- [Apriel Agent Preview: 엔터프라이즈 에이전트를 위한 효율적 post-training](https://huggingface.co/papers/2612.25636)
+  gemma4-26B-A4B-it를 post-training한 open-weight 엔터프라이즈 에이전트 모델임. 약 12,500 GPU-hour라는 적은 compute로 업무용 에이전트 성능을 끌어올리면서 기본 모델의 범용 능력도 유지함.
+- [DeFormer: 4개 stem을 넘어서는 latent 기반 음원 분리](https://huggingface.co/papers/2612.27220)
+  음악 믹스를 보컬·드럼 등 4개가 아니라 12개 악기군 stem으로 분리하는 모델임. 소스 간 상호작용을 모델링하고 희소·편향된 라벨에 맞춘 학습법으로 객관·주관 평가 모두 baseline을 넘음.
+- [Lorikeet: 파노라마 촬영·인식·편집을 위한 통합 멀티모달 모델](https://huggingface.co/papers/2612.26249)
+  파노라마 관련 13개 작업(촬영·인식·편집)을 하나의 멀티모달 모델로 통합함. 스티칭 전 듀얼 어안 이미지와 equirectangular 입력을 모두 받고, 작업별 head 없이 prompt만으로 처리함.
+- [RoVeRSI: 배치 데이터 스트림의 노이즈 피드백으로 하는 rolling 검증 재귀적 자기개선](https://huggingface.co/papers/2612.25282)
+  에이전트가 노이즈 섞인 사용자 피드백으로 계속 개선되도록, 변경안을 제안한 뒤 이후 과제에서 검증하는 rolling 방식임. held-out 성능이 baseline보다 좋음.
 
 ## 🦉 GeekNews
 
-- [Ask HN: AI로 코딩하면서 점점 멍청해지는 걸 어떻게 막을 수 있을까요?](https://news.ycombinator.com/item?id=50906074)
-  AI 덕에 생산성이 크게 올랐지만, 그 속도가 당연한 기대치가 되면서 AI 작업 로그를 대충 훑고 넘기게 된다는 주니어 개발자의 고민임. 직접 구현해 보는 시간을 따로 두는 등 역량을 지키는 방법들이 댓글로 공유됨.
-- [AI 시대에 WebAssembly를 다시 주목해야 하는 이유](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
-  Wasm 도입의 걸림돌이던 툴체인 설정과 언어 간 연동을 이제 AI가 대신 해 줌. 동시에 AI 에이전트가 생성한 코드를 안전하게 돌릴 가벼운 sandbox로도 Wasm이 주목받는다는 내용임.
-- [AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙](https://jonathannen.com/principles-of-loop-engineering/)
-  AI가 자율적으로 작업하고 결과를 평가해서 고치는 과정을 반복하게 설계하는 '루프 엔지니어링' 원칙을 정리한 글임. 측정 가능한 목표 설정, 빠른 피드백 등 9가지 원칙을 제시함.
-- [풀 리퀘스트를 없애고 장점만 남기기](https://delta.dev/blog/pull-requests-the-good-parts)
-  Zed가 만든 AI 코딩 협업 도구 Delta 팀은 오픈소스 저장소를 빼면 몇 달째 PR 없이 협업 중임. PR의 장점인 리뷰와 맥락 공유만 살리고 대기 시간은 없앤 방식을 소개함.
-- [CI 속도를 3배 높인 방법](https://glass.ramp.com/news/how-we-made-our-ci-3x-faster)
-  Glass 개발팀이 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 줄인 과정임. 프론트엔드만 바꾸면 약 50초 만에 모든 검사 결과를 받을 수 있게 됨.
+- [AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유](https://www.youtube.com/watch?v=Xa6rrKzNTIg)
+  고객과 직접 일하며 문제 발견부터 설계·개발·배포까지 책임지는 FDE 채용 공고가 1년 새 400% 늘어남. AI 도입이 결국 현장 맞춤 구현에 달려 있어 이런 역할 수요가 급증했다는 분석임.
+- [Opensky - OpenAI Skydive의 오픈소스 대안](https://github.com/saadkamal/opensky)
+  macOS·Windows·Linux에서 음성이나 텍스트로 여러 앱을 오가며 컴퓨터를 조작하는 오픈소스 AI 에이전트임. '검색 버튼 가리켜 줘'처럼 말하면 화면을 보고 바로 수행함.
+- [메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?](https://franciscotrindade.me/blog/makers-schedule-agents-schedule/)
+  Paul Graham의 메이커/매니저 시간표 개념을 확장한 글임. 여러 에이전트가 번갈아 사람의 개입을 요구하면서 하루가 잘게 쪼개지는 '에이전트 시간표' 때문에 코딩은 빨라져도 더 바빠진다고 분석함.
+- [문제를 푸는 AI가 놓치는 것 - 어떤 문제를 풀어야 하는가](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+  fast.ai 공동창업자 Rachel Thomas의 글임. AI가 주어진 문제 풀이에만 집중하면서, 어떤 문제를 풀지 찾는 과정과 직접 해결하며 얻는 성장·만족감을 놓치게 된다고 지적함.
+- [설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
+  LLM의 gate 가중치 일부만 0으로 만들고 나머지는 그대로 두는 Deletion Tuning 기법을 소개함. 어떤 가중치를 지울지만 학습하는 방식이라 가볍게 동작을 바꿀 수 있음.
 
 ---
 ## 📅 이전 날짜
 
+- [2026-12-17](data/2026-12-17.md)
 - [2026-11-27](data/2026-11-27.md)
 - [2026-11-26](data/2026-11-26.md)
 - [2026-11-25](data/2026-11-25.md)
@@ -69,4 +70,3 @@
 - [2026-11-01](data/2026-11-01.md)
 - [2026-10-31](data/2026-10-31.md)
 - [2026-10-30](data/2026-10-30.md)
-- [2026-10-29](data/2026-10-29.md)
