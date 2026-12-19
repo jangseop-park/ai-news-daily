@@ -1,46 +1,47 @@
 # 📰 AI 뉴스 데일리
 
-> 마지막 업데이트: 2026-12-19
+> 마지막 업데이트: 2026-12-20
 
-# AI 뉴스 — 2026-12-19
+# AI 뉴스 — 2026-12-20
 
 ## 🔥 GitHub Trending (Python)
 
-- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai): AI 에이전트(Claude, GPT, Copilot 등)가 150개 이상의 보안 도구를 자율 실행하게 해주는 MCP 서버임. 침투 테스트·버그바운티 자동화용이며 오늘 하루 521스타 받음.
-- [BerriAI/litellm](https://github.com/BerriAI/litellm): 100개 이상의 LLM API를 OpenAI 포맷으로 호출하게 해주는 AI 게이트웨이임. Rust 코어 + Python SDK 구조로 비용 추적·가드레일·로드밸런싱 지원함.
-- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): 홍콩대 HKUDS의 개인용 트레이딩 에이전트임. 자연어로 전략을 설명하면 리서치·백테스트·매매 아이디어 생성을 에이전트가 처리함.
-- [langgenius/dify](https://github.com/langgenius/dify): 에이전트 워크플로·RAG 파이프라인을 노코드로 구성하는 오픈소스 LLM 앱 플랫폼임. 클라우드·VPC·셀프호스팅 배포 모두 지원함.
-- [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo): NVIDIA의 Physics-AI 오픈소스 프레임워크임. 물리 시뮬레이션 대체 모델(neural operator, GNN 등) 연구·학습·배포를 지원함.
+- [google/GNM](https://github.com/google/GNM): Google이 공개한 파라메트릭 인체 모델과 인식(perception) 스택 오픈 생태계임. 첫 결과물로 머리 모델 GNM Head를 공개함. 아바타·얼굴 추적·3D 재구성 연구에 바로 쓸 수 있음.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): Claude Code·Codex·Cursor·Gemini CLI에서 재사용 가능한 AI 에이전트 스킬 3,800여 개 모음임. AAS Core로 로컬 카탈로그 검색 기능도 제공함.
+- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB): 애널리스트·퀀트·AI 에이전트를 위한 오픈 금융 데이터 플랫폼임. 주식·경제 데이터를 한 인터페이스로 불러와 분석할 수 있음.
+- [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive): 음성과 화면 인식을 결합한 오픈소스 Mac 에이전트임. 말로 지시하면 Mac이 직접 조작함. OpenAI Skydive의 오픈소스 대안 성격임.
+- [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser): 소스 레벨 fingerprint 패치로 봇 탐지를 우회하는 stealth Chromium임. Playwright를 그대로 대체(drop-in)할 수 있어 스크래핑·에이전트 브라우징에 쓰임.
 
 ## 📄 Hugging Face Papers
 
-- [AASIST4: 파운데이션 모델·데이터·벤치마크 전반의 음성 딥페이크 탐지 대규모 연구](https://huggingface.co/papers/2612.23279)
-  W2V-BERT 2.0 프론트엔드에 AASIST 그래프 백엔드를 키워 붙인 음성 딥페이크 탐지기임. 40개 넘는 언어, 42개 코퍼스의 2.6만 시간 데이터로 학습함. 15개 공개 벤치마크 통합 EER 4.05%로 기존 최고(16.3%)보다 4배 낮음. 80개 넘는 모델을 비교해 보니 프론트엔드가 성능에 가장 중요했음.
-- [ARC-AGI-3D: 3D 시뮬레이션 환경에서 추상적 목표 기반 과제 수행 벤치마크](https://huggingface.co/papers/2612.28817)
-  물리 기반 3D 환경 12개 씬, 48개 과제로 에이전트가 추상적 지시만 보고 규칙 발견·계획·기억·돌발 대응을 해내는지 평가함. 고수준 의사결정 트랙과 로봇 관절·그리퍼를 직접 제어하는 Native 트랙으로 나뉨. 사람 20명과 비교한 결과 에이전트와 사람 사이 격차가 큼.
-- [FEAL: 에이전트 실험실을 위한 첫 번째 시험](https://huggingface.co/papers/2612.25628)
-  실험 장비를 직접 다루는 AI 에이전트가 측정 실패를 알아채고 안전하게 멈출 수 있는지 평가하는 벤치마크임. 실제 측정 기록으로 가상 실험을 만들고, 유익한 측정 선택·오염 데이터 탐지·안전 중단 능력을 봄. 예: 염색이 안 된 빈 현미경 이미지를 보고 세포 0개라고 보고하는지 확인함.
-- [OctoPhys: 동시 발생 사건의 직교 분리로 물리적으로 그럴듯한 영상 생성](https://huggingface.co/papers/2612.29445)
-  여러 물리 현상이 동시에 일어나는 장면에서 영상 생성 모델이 사건을 뒤섞는 문제(예: 향 연기가 숟가락에서 나옴)를 해결함. 사건 간 간섭을 줄이는 직교성 목표와 사건별 물리 정합성 목표를 함께 씀. VideoPhy2·Physics-IQ 등에서 물리적 타당성이 크게 향상됨.
-- [Ageval: 장시간 실행 에이전트를 위한 조합형·내구성 평가 프레임워크](https://huggingface.co/papers/2612.28044)
-  몇 시간씩 도는 에이전트 평가용 프레임워크임. 과제 로직·하네스·실행 환경·모델 설정을 플러그인 슬롯으로 분리해 조합 비교가 쉬움. 대화 이력과 환경 상태를 함께 저장해 중단돼도 이어서 실행 가능함.
+- [능력 한계에서 학습하기: 정책 기반 과제 합성으로 스스로 개선하는 검색 에이전트](https://huggingface.co/papers/2612.28290)
+  35B 파라미터 검색 에이전트가 스스로 만든 질문과 비동기 강화학습으로 로컬 웹 유사 코퍼스에서 학습함. 자기 능력 한계 근처 난이도의 과제를 합성해 long-horizon 검색 정확도를 높이고 벤치마크에서 강한 성능을 보임.
+- [체화된 유동 지능 벤치마크 (Flint)](https://huggingface.co/papers/2612.29393)
+  낯선 3D 환경에서 1인칭 시각만으로 목표를 추론하고 장치를 조작해 해결하는 능력을 평가하는 Flint 벤치마크(물리 퍼즐 283개)를 제안함. 사전 정보 없이 환경 구조를 파악해야 하며, frontier 모델도 이 능력이 아직 크게 부족함을 보여줌.
+- [A²-JEPA: 연속 예측에서 결과 예측으로, JEPA 월드 모델의 행동 동역학 학습](https://huggingface.co/papers/2612.28528)
+  action excitation과 action inference를 결합해 JEPA 월드 모델이 행동의 결과를 학습하도록 함. 전문가 시연 범위를 벗어난 목표에서도 goal-conditioned planning 성능이 향상됨.
+- [Joint Discrete Diffusion (JoDD)](https://huggingface.co/papers/2612.29437)
+  discrete diffusion 언어 모델은 한 스텝에서 토큰을 독립 샘플링해 적은 스텝에서 품질이 급락함. 고정된 backbone에 작은 linear-chain CRF 헤드를 붙여 토큰 간 결합 분포를 정확히 모델링함. low-rank 파라미터화로 오버헤드가 작음.
+- [FaithProfile-Bench: LLM 추천 시스템 사용자 프로필의 충실도 평가](https://huggingface.co/papers/2612.28814)
+  LLM이 생성한 자연어 사용자 프로필이 실제 이용 기록에 충실한지 평가하는 벤치마크임. 정적·시간적 충실도를 구분하고, 기록 순서를 뒤집어 비교하는 counterfactual 평가기로 시간 관련 오류를 잡아냄.
 
 ## 🦉 GeekNews
 
-- [OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱·웹 UI 구현](https://opencode.ai/changelog/v2.6.0)
-  오픈소스 코딩 에이전트 OpenCode가 Electron+SolidJS UI를 Rust와 Rune으로 다시 만듦. 데스크톱 앱 실행 시 Chromium을 띄우지 않아 가볍고 빨라짐.
-- [초기 스타트업은 언제부터 광고비를 써야 할까?](https://gtm.stage2.capital/p/when-is-the-right-time-to-start-spending)
-  HubSpot에서 10년간 유료 광고를 맡았던 Rex Gelb의 조언임. 목표 고객을 정하고 그들이 제품을 계속 쓰는지(리텐션) 확인한 다음에야 광고를 소규모로 시험하라고 권함.
-- [Mistral 5 Nano·Flash 공개 - GPU 한 장으로 돌리는 오픈 웨이트 모델](https://mistral.ai/news/mistral-5/)
-  Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 2종을 프리뷰로 공개함. 둘 다 100만 토큰 컨텍스트와 한국어 포함 다국어를 지원하고 GPU 한 장으로 구동 가능함.
-- [Claude Conjectures - AI와 과학자가 함께 세운 생물학 가설 270건 공개](https://www.anthropic.com/conjectures)
-  Anthropic이 자사 과학자와 Claude가 함께 세운 생물학 가설 270건을 공개함. 두 달간 수천 개의 Claude 에이전트가 공개 데이터를 분석해 도출했고, 외부 검증 연구에 최대 1억 달러를 지원함.
-- [Amazon Chronos-3 - 미래를 자연어로도 설명해주는 시계열 예측 모델](https://huggingface.co/amazon/chronos-3-base)
-  매출·서버 부하·전력 소비 같은 시계열 데이터를 추가 학습 없이(zero-shot) 예측하는 파운데이션 모델임. 예측 결과를 자연어로 설명하는 기능이 추가됨.
+- [AI 검색의 '새로운' SEO 기법 7가지, 뿌리는 웹보다 오래됐다](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/)
+  AI 검색 최적화 원리는 도서관학·인지심리학·정보검색 연구에서 나왔음. Ahrefs가 브랜드 7.5만 개를 분석한 결과 Google AI Overviews 노출과의 상관계수는 웹상 브랜드 언급(0.664)이 백링크(0.218)의 약 3배였음. 한 번의 순위보다 반복 질문 시 등장 비율을 보는 게 유용함.
+- [Google, 병렬 에이전트 실행에 최적화한 Gemini Helium 공개](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+  Gemini Hydrogen 최고 점수와 동률이면서 출력 토큰을 40% 넘게 줄인 모델임. 100만 토큰 컨텍스트, 입력 $1.50/출력 $7.50(100만 토큰당). Neon이 계획하고 Helium 25개가 동시에 게임을 테스트해 버그 4개를 고친 데모를 공개함. 환각도 절반 가까이 줄었다고 함.
+- [AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까?](https://www.youtube.com/watch?v=qHrXR1KYVjg)
+  Ghostty 개발자 Mitchell Hashimoto는 명세가 명확하고 결과를 독립 검증할 수 있으면 AI 코드를 거의 안 읽고, 핵심 기반(libghostty)은 모든 변경을 검토함. 큰 작업을 100개 넘는 작은 작업으로 쪼개 에이전트 수십 개를 돌림. 신입에겐 OS·네트워크 원리와 에이전트 지휘 연습을 권함.
+- [Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?](https://pivotal.substack.com/p/the-rebel-playbook)
+  Windkey 창업자 Abraham Thomas의 글임. 모델 기업은 코딩 도구 성공을 모든 산업에 복제하려 하지만, 현장별 예외·관행 파악이 필요함. 스타트업은 여러 회사 모델을 작업별로 조합하고, 고객 신뢰로 문서화 안 된 업무 절차를 제품에 녹여 선순환을 만들 수 있음.
+- [Astigmo - 내 난시에 맞춰 진화시킨 코딩 폰트](https://healeycodes.com/evolving-a-coding-font-for-astigmatism)
+  세로 번짐 난시를 모사한 뒤 폰트 465종으로 학습한 신경망이 세 글자 중 가운데를 얼마나 맞히는지로 가독성을 평가함. Claude Opus 5.5가 약 10시간 동안 후보 폰트 243개를 진화시켜 il1I·0Oo 구분이 쉬운 폰트를 만듦.
 
 ---
 ## 📅 이전 날짜
 
+- [2026-12-19](data/2026-12-19.md)
 - [2026-12-18](data/2026-12-18.md)
 - [2026-12-17](data/2026-12-17.md)
 - [2026-11-27](data/2026-11-27.md)
@@ -69,4 +70,3 @@
 - [2026-11-03](data/2026-11-03.md)
 - [2026-11-02](data/2026-11-02.md)
 - [2026-11-01](data/2026-11-01.md)
-- [2026-10-31](data/2026-10-31.md)
