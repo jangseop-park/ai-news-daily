@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-24",
+  "github_trending": [
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "에이전트·LLM·ML 모델을 디버깅·평가·모니터링하는 오픈소스 AI 엔지니어링 플랫폼임.",
+      "description_en": "Open source AI engineering platform to debug, evaluate and monitor agents, LLMs and ML models."
+    },
+    {
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "파이썬 타입 힌트를 이용한 데이터 검증 라이브러리임.",
+      "description_en": "Data validation using Python type hints."
+    },
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "처리량이 높고 메모리 효율적인 LLM 추론·서빙 엔진임.",
+      "description_en": "High-throughput, memory-efficient inference and serving engine for LLMs."
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "전문적인 UI/UX 제작을 돕는 디자인 지능 AI 스킬임.",
+      "description_en": "An AI skill providing design intelligence for building professional UI/UX."
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "웹사이트를 역분석해 타입이 있는 API 클라이언트로 만드는 도구임. Claude Code·Codex 등과 함께 동작함.",
+      "description_en": "Reverse engineer websites into typed API clients; works with Claude Code, Codex, Cursor and OpenCode."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "Agent-Venus: 효율적 에이전트의 능력·안전 경계 확장",
+      "title_en": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "summary": "과도한 거절과 성능 저하 없이 안전성을 갖춘 MoE 에이전트 모델 계열(125B-A6B, 35B-A3B)을 제안함.",
+      "summary_en": "Introduces intrinsically safe MoE agent models that aim to avoid over-refusal and capability regressions."
+    },
+    {
+      "title": "WorldRUA: 월드 모델을 내장한 제로샷 로봇 사용 에이전트",
+      "title_en": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "summary": "로봇 데이터·학습 없이 로봇을 조작하는 에이전트가 행동하면서 자체 월드 모델을 키워야 한다고 주장함.",
+      "summary_en": "Argues robot-use agents should grow their own world model while acting, without robot data or training."
+    },
+    {
+      "title": "ZPressor++: 확장 가능한 피드포워드 NVS를 위한 적응형 압축",
+      "title_en": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "summary": "입력 시점이 많아질 때 생기는 새 시점 합성의 성능 저하를 병목 압축으로 해결하려 함.",
+      "summary_en": "Adaptive bottleneck-aware compression to address degradation of feed-forward novel view synthesis with dense views."
+    },
+    {
+      "title": "See2Work: 현실적인 시각 작업 환경의 업무 에이전트 벤치마크",
+      "title_en": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "summary": "9개 직업 분야 120개 시각 업무 과제로 에이전트를 평가함.",
+      "summary_en": "A benchmark of 120 visual working tasks across nine occupational domains."
+    },
+    {
+      "title": "프로그램으로서의 기억: 에이전트는 경험을 다시 읽지 말고 실행해야 하는가",
+      "title_en": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "summary": "기억을 문맥으로 주는 대신 행동 허용 여부를 명시적으로 정하는 프로그램으로 표현하는 MemAP를 제안함.",
+      "summary_en": "Proposes MemAP, expressing experience as programs that determine action admissibility and values."
+    }
+  ],
+  "geeknews": []
+}
