@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-25",
+  "github_trending": [
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "전문적인 UI/UX 제작을 돕는 디자인 지능 AI 스킬임.",
+      "description_en": "An AI skill providing design intelligence for building professional UI/UX."
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "구글 제품·기술용 에이전트 스킬 모음임.",
+      "description_en": "Agent Skills for Google products and technologies."
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "격리된 대상 머신에서 데스크톱·브라우저·터미널 작업을 하는 컴퓨터 사용 에이전트와 CLI임.",
+      "description_en": "A computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines."
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "웹사이트를 역분석해 타입이 있는 API 클라이언트로 만드는 도구임.",
+      "description_en": "Reverse engineer any website into a typed API client."
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "사진 한 장으로 실시간 얼굴 교체와 영상 딥페이크를 하는 도구임.",
+      "description_en": "Real-time face swap and one-click video deepfake with a single image."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "WebsiteBench: AI 에이전트는 브라우저 탐색만으로 웹사이트를 다시 만들 수 있는가",
+      "title_en": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "summary": "웹사이트 70개를 탐색만으로 복제하게 하고 숨은 테스트 46,916개로 평가하는 벤치마크임.",
+      "summary_en": "A benchmark of 70 full-stack websites that agents rebuild from browser exploration, scored with 46,916 hidden tests."
+    },
+    {
+      "title": "무엇을 기억할지 배우기: 장기 AI 에이전트용 전용 기억 작성기",
+      "title_en": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "summary": "Qwen3.5-9B 기반의 기억 작성 전용 모델과 평가 체계를 제안함.",
+      "summary_en": "Dedicated memory-writing models built on Qwen3.5-9B, with an end-to-end evaluation framework."
+    },
+    {
+      "title": "한 번의 통과로 행동을 생성하는 병렬화 플로우",
+      "title_en": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "summary": "여러 잡음 제거 단계를 한 번에 병렬 처리해 로봇 정책의 반응 속도를 높이려 함.",
+      "summary_en": "Denoises multiple timesteps in parallel in one forward pass to speed up flow-based robot policies."
+    },
+    {
+      "title": "집중된 기울기가 망각을 키운다: 지속 멀티모달 학습을 위한 주방향 투영",
+      "title_en": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "summary": "갱신이 일부 공유 파라미터에 몰리면 망각이 커짐을 분석하고 해법을 제안함.",
+      "summary_en": "Finds that concentrated updates on shared parameters amplify forgetting and proposes dominant-direction projection."
+    },
+    {
+      "title": "med-e1: 재귀적 자기개선으로 의료 에이전트의 행동 기반 구축",
+      "title_en": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.35112",
+      "summary": "임상 스킬과 도구 15개(참고 자료 75종)를 묶은 플러그인 라이브러리와 진화 엔진을 제시함.",
+      "summary_en": "A plugin library of clinical skills and 15 tools over 75 reference sources, plus the engine that evolved it."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+      "title_en": "Firecracker vs gVisor for AI agent sandboxes",
+      "url": "https://news.hada.io/topic?id=39643",
+      "summary": "설치할 도구가 작업마다 다르면 Firecracker, 고정돼 있으면 gVisor가 적합하다는 비교임.",
+      "summary_en": "Firecracker suits agents with varying tooling; gVisor suits fixed, tested toolsets."
+    },
+    {
+      "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+      "title_en": "Open-source AI advocates rally ahead of Washington policy fight",
+      "url": "https://news.hada.io/topic?id=39642",
+      "summary": "새 의회를 앞두고 오픈소스 AI의 가치를 알리기 위한 연합이 구성되는 중임.",
+      "summary_en": "Researchers, nonprofits and companies are forming a coalition to make the case for open-source AI."
+    },
+    {
+      "title": "젠슨 황 “NVIDIA는 이제 프런티어 AI 모델 기업이 될 것”",
+      "title_en": "Jensen Huang: NVIDIA will be a frontier AI model company",
+      "url": "https://news.hada.io/topic?id=39635",
+      "summary": "젠슨 황이 NVIDIA가 프런티어 AI 모델 기업이 될 것이라고 선언함.",
+      "summary_en": "Jensen Huang says NVIDIA will become a frontier AI model company."
+    },
+    {
+      "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+      "title_en": "Neutrino-2: a 26B reasoning model in 4.8GB",
+      "url": "https://news.hada.io/topic?id=39626",
+      "summary": "26B 모델 가중치를 4.8GB로 압축한 추론 모델이 공개됨.",
+      "summary_en": "Fermion Research released a 26.4B-parameter model compressed to 4.8GB."
+    },
+    {
+      "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+      "title_en": "Dutch court bans sale of Meta smart glasses",
+      "url": "https://news.hada.io/topic?id=39636",
+      "summary": "암스테르담 법원이 Meta 스마트 안경의 일반 소비자 판매를 금지함.",
+      "summary_en": "An Amsterdam court banned consumer sales of Meta smart glasses."
+    }
+  ]
+}
