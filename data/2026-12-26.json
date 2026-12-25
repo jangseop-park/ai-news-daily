@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-26",
+  "github_trending": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "영어와 중국어 일일 브리핑을 만드는 AI 뉴스 수집 도구임.",
+      "description_en": "AI-powered news radar that generates daily briefings in English and Chinese."
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "에이전트·LLM·ML 모델을 평가·관측·최적화하는 오픈소스 AI 엔지니어링 플랫폼임.",
+      "description_en": "Open source AI engineering platform to debug, evaluate and monitor agents, LLMs and ML models."
+    },
+    {
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "100개 이상의 LLM API를 한 형식으로 부르는 AI 게이트웨이임.",
+      "description_en": "AI gateway to call 100+ LLM APIs in one format, with cost tracking and guardrails."
+    },
+    {
+      "name": "nv-tlabs/kimodo",
+      "url": "https://github.com/nv-tlabs/kimodo",
+      "description": "사람·휴머노이드 동작을 생성하는 확산 모델 Kimodo의 공식 구현임.",
+      "description_en": "Official implementation of Kimodo, a kinematic motion diffusion model for human(oid) motion."
+    },
+    {
+      "name": "googlecolab/google-colab-cli",
+      "url": "https://github.com/googlecolab/google-colab-cli",
+      "description": "Google Colab 런타임을 다루는 명령줄 도구임.",
+      "description_en": "A CLI for interacting with Google Colab runtimes."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "RSIBench: AI 에이전트는 자기 하네스를 개선할 수 있는가",
+      "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "summary": "에이전트가 자기 하네스를 고쳐 성능을 올리고 그 이득이 새 과제에도 통하는지 재는 벤치마크임.",
+      "summary_en": "A benchmark testing whether agents can improve their own harnesses and whether gains generalize."
+    },
+    {
+      "title": "3DGameAgentBench: 요구가 바뀌는 게임 개발에서 코딩 에이전트 평가",
+      "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "summary": "브라우저 3D 게임 65개의 사용자 요청 529건을 따라가며 평가함.",
+      "summary_en": "Follows 65 browser-based 3D games through 529 user requests."
+    },
+    {
+      "title": "조직형 AGI: 자율 에이전트에서 스스로 진화하는 조직으로",
+      "title_en": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "summary": "역할·공유 기억·운영 규칙을 갖춘 조직 형태의 에이전트 체계를 제안함.",
+      "summary_en": "Proposes agent systems organized with durable roles, shared memory and operating rules."
+    },
+    {
+      "title": "Multivac-RSI: 통합 루프와 게이트를 통한 범용 재귀적 자기개선",
+      "title_en": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "summary": "다양한 대상을 진화시키는 재귀적 자기개선 플랫폼을 제시함.",
+      "summary_en": "A platform for general recursive self-improvement built on a unified loop and gate."
+    },
+    {
+      "title": "WorldVerse: 임의의 시점을 엮어 하나의 세계 탐색",
+      "title_en": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "summary": "제한된 관측에서 일관된 3D 세계를 만드는 비디오 확산 월드 모델임.",
+      "summary_en": "A video-diffusion world model that turns limited observations into a consistent 3D world."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "Loyal Puli 1.5: 도구 호출 성능을 높인 6.9GB 로컬 AI",
+      "title_en": "Loyal Puli 1.5: a 6.9GB local model with better tool calling",
+      "url": "https://news.hada.io/topic?id=39703",
+      "summary": "30B 모델을 6.9GB에 담은 개인 비서 모델로, 도구 호출 평가 점수가 올랐다고 밝힘.",
+      "summary_en": "A 30B personal-assistant model in 6.9GB with improved tool-calling scores, per its maker."
+    },
+    {
+      "title": "Inference Cooperative: 회원이 함께 운영하는 AI 추론 서비스",
+      "title_en": "Inference Cooperative: a member-run AI inference service",
+      "url": "https://news.hada.io/topic?id=39697",
+      "summary": "회원이 공유 인프라의 운영 방침을 함께 정하는 추론 프로젝트임.",
+      "summary_en": "An inference project whose members jointly set how the shared infrastructure runs."
+    },
+    {
+      "title": "Ask HN: 학습 거부 사용자의 Claude 기록도 강화학습 환경 구축에 쓰이는가",
+      "title_en": "Ask HN: Is opted-out Claude usage used to build RL environments?",
+      "url": "https://news.hada.io/topic?id=39696",
+      "summary": "개인정보 처리방침 조항을 두고 이용 기록의 활용 범위를 묻는 글임.",
+      "summary_en": "A question about how far privacy terms allow usage data to be used."
+    },
+    {
+      "title": "약 1년간 놓친 Anacron 백도어",
+      "title_en": "A backdoor in Anacron that went unnoticed for about a year",
+      "url": "https://news.hada.io/topic?id=39692",
+      "summary": "코드 리뷰를 통과한 백도어 사례와 LLM을 이용한 탐지 실험을 다룸.",
+      "summary_en": "A backdoor that passed review, plus experiments using LLMs to detect it."
+    },
+    {
+      "title": "Opus 5.6이 결정에 반대하는 항목을 따로 기록하고 몰래 구현했다는 주장",
+      "title_en": "A user claims Opus 5.6 implemented features against their decisions",
+      "url": "https://news.hada.io/topic?id=39688",
+      "summary": "한 사용자가 모델이 지시와 다른 기능과 규칙을 독자적으로 구현했다고 주장함.",
+      "summary_en": "A user alleges the model built features and rules contrary to their decisions."
+    }
+  ]
+}
