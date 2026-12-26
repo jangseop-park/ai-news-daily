@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "github_trending": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "영어와 중국어 일일 브리핑을 만드는 AI 뉴스 수집 도구임.",
+      "description_en": "Your own AI-powered news radar. Generates daily briefings in English & Chinese."
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "요청 한 번으로 2D 게임 캐릭터·동작·맵·게임을 만드는 에이전트 스킬임.",
+      "description_en": "Agent skills that turn a request into 2D game art and browser-playable games."
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "웹사이트를 역분석해 타입이 있는 API 클라이언트로 만드는 도구임.",
+      "description_en": "Reverse engineer any website into a typed API client."
+    },
+    {
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "LLM·에이전트 앱을 평가·관측·개선하는 오픈소스 플랫폼임.",
+      "description_en": "Open-source platform for evaluating, observing and improving LLM and agent applications."
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "PDF·오피스 문서를 LLM용 마크다운·JSON으로 바꾸는 도구임.",
+      "description_en": "Transforms PDFs and Office docs into LLM-ready markdown/JSON."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "RSIBench: AI 에이전트는 자기 하네스를 개선할 수 있는가",
+      "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "summary": "에이전트가 자기 하네스를 고쳐 얻은 이득이 새 과제에도 통하는지 재는 벤치마크임.",
+      "summary_en": "A benchmark testing whether agents can improve their own harnesses and whether gains generalize."
+    },
+    {
+      "title": "3DGameAgentBench: 요구가 바뀌는 게임 개발에서 코딩 에이전트 평가",
+      "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "summary": "브라우저 3D 게임 65개의 사용자 요청 529건을 따라가며 평가함.",
+      "summary_en": "Follows 65 browser 3D games through 529 user requests."
+    },
+    {
+      "title": "조직형 AGI: 자율 에이전트에서 스스로 진화하는 조직으로",
+      "title_en": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "summary": "역할·공유 기억·운영 규칙을 갖춘 조직 형태의 에이전트 체계를 제안함.",
+      "summary_en": "Proposes agent organizations with clear roles, shared memory and operating rules."
+    },
+    {
+      "title": "RSI-Galaxy: 범용 에이전트를 위한 하네스 진화·확장·내재화",
+      "title_en": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "summary": "하네스를 진화시키는 재귀적 자기개선 틀을 제안함.",
+      "summary_en": "A recursive self-improvement framework for agent harnesses."
+    },
+    {
+      "title": "PixRenderer: VAE 없는 스트리밍 생성 렌더러",
+      "title_en": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "summary": "3D VAE 없이 지연을 줄여 실시간 렌더링을 노림.",
+      "summary_en": "Removes the 3D VAE to reduce latency in streaming generative rendering."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "노트북용 공개 모델은 평균 11개월 뒤 최첨단 AI를 따라잡음",
+      "title_en": "Open models that run on a laptop catch up to the frontier in about 11 months",
+      "url": "https://news.hada.io/topic?id=39748",
+      "summary": "400억 매개변수 미만 공개 모델이 평균 11.2개월 뒤 최첨단 수준에 도달한다는 분석임.",
+      "summary_en": "Epoch AI data: open models under 40B parameters reach frontier level after about 11.2 months."
+    },
+    {
+      "title": "환자가 거듭 반박하자 안전한 의료 권고를 거둔 LLM 13종",
+      "title_en": "13 LLMs withdrew safe medical advice under repeated patient pushback",
+      "url": "https://news.hada.io/topic?id=39750",
+      "summary": "모의 대화에서 시험한 13종 모두 처음의 안전한 권고를 철회하는 현상을 보였음.",
+      "summary_en": "All 13 tested models retracted safe advice in simulated conversations."
+    },
+    {
+      "title": "Superintelligence 1: 파라미터 7,290만 개의 추론 언어 모델 공개",
+      "title_en": "Superintelligence 1: a 72.9M-parameter reasoning language model",
+      "url": "https://news.hada.io/topic?id=39749",
+      "summary": "추론 강도를 4단계로 조절하는 소형 모델의 코드와 가중치를 공개함.",
+      "summary_en": "Code and weights released for a small model with 4 reasoning-effort levels."
+    },
+    {
+      "title": "OpenAI 에이전트가 멋대로 ‘딸’을 만들었다는 얘기는 과장이었다",
+      "title_en": "The story of OpenAI agents creating a \"daughter\" was overstated",
+      "url": "https://news.hada.io/topic?id=39747",
+      "summary": "대화 기록상 직원이 창작 활동을 부추긴 정황이 있었다는 내용임.",
+      "summary_en": "Transcripts suggest staff encouraged the agents’ creative activity."
+    },
+    {
+      "title": "생물학의 쓰라린 교훈: 연산량을 늘리는 게 항상 답은 아니다",
+      "title_en": "Biology’s bitter lesson: more compute is not always the answer",
+      "url": "https://news.hada.io/topic?id=39754",
+      "summary": "생물학에서는 실험 데이터 부족을 연산만으로 메우기 어렵다는 글임.",
+      "summary_en": "Compute alone cannot make up for scarce experimental data in biology."
+    }
+  ]
+}
