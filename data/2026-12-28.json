@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-28",
+  "github_trending": [
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "AI 에이전트가 트위터·레딧·유튜브 등을 API 요금 없이 읽고 검색하게 해 주는 CLI임.",
+      "description_en": "Give your AI agent eyes to read and search the internet from one CLI, with zero API fees."
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "링크드인 글·댓글 작성과 피드 분석을 돕는 Claude Code·Codex용 스킬 12개 모음임.",
+      "description_en": "12 Claude Code and Codex skills for writing LinkedIn posts and comments and analyzing feeds."
+    },
+    {
+      "name": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "대규모 약지도 학습 기반의 범용 음성 인식 모델임.",
+      "description_en": "Robust speech recognition via large-scale weak supervision."
+    },
+    {
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "GPU 가속 시뮬레이션·로보틱스·머신러닝용 파이썬 프레임워크임.",
+      "description_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "PDF·오피스 문서를 LLM용 마크다운·JSON으로 바꾸는 도구임.",
+      "description_en": "Transforms complex documents into LLM-ready markdown/JSON."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "CADFlow: 전문 CAD 작업 흐름으로 멀티모달 에이전트 평가",
+      "title_en": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "summary": "기계·건축·회로 등 5개 분야의 전문 CAD 과제 130개로 에이전트를 평가하는 벤치마크임.",
+      "summary_en": "A benchmark of 130 professional CAD assignments across five domains for evaluating multimodal agents."
+    },
+    {
+      "title": "2KB 토큰: 층이 함께 쓰는 KV 캐시에 직접 어텐션",
+      "title_en": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "summary": "모든 층의 키·값을 토큰당 2KB로 압축해 긴 문맥 추론의 메모리를 줄임.",
+      "summary_en": "Compresses all layers’ keys and values into a shared 2 KB code per token to cut long-context memory."
+    },
+    {
+      "title": "평문 속의 상태: 에이전트 인계에서 언어가 일을 바꾸는 방식",
+      "title_en": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "summary": "에이전트 간 인계에서 요구가 제안으로, 열린 질문이 결론으로 바뀌는 왜곡을 측정함.",
+      "summary_en": "Measures how handoffs between LLM agents shift the status of claims and change decisions."
+    },
+    {
+      "title": "네스테로프 정책 최적화",
+      "title_en": "Nesterov Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "summary": "과제 성능을 높이면서 일반 능력을 지키는 비정책 강화학습 알고리즘을 제안함.",
+      "summary_en": "An off-policy RL algorithm that improves task performance while preserving general capability."
+    },
+    {
+      "title": "MoRA-World: 로봇이 연습할 수 있는 세계",
+      "title_en": "MoRA-World: A World Robots Can Practice In",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "summary": "영상 생성과 3D 안내를 결합해 로봇 학습용 신경 시뮬레이터를 만듦.",
+      "summary_en": "A hybrid neural simulator combining video generation with explicit 3D guidance for robot learning."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "한 시대의 끝: 손으로 코드를 쓰는 건 내년이 마지막일지도",
+      "title_en": "The end of an era: next year may be the last I write code by hand",
+      "url": "https://news.hada.io/topic?id=39718",
+      "summary": "25년 넘게 코딩한 개발자가 에이전트 이후 직접 코드를 쓰지 않게 됐다고 돌아봄. (14점)",
+      "summary_en": "A developer of 25+ years reflects on no longer writing code by hand since using agents."
+    },
+    {
+      "title": "구글, 3D 인체 모델 GNM 공개",
+      "title_en": "Google releases GNM, an open 3D human model",
+      "url": "https://news.hada.io/topic?id=39716",
+      "summary": "사진·영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델임. (10점)",
+      "summary_en": "An open-source model that reconstructs 3D faces from images and video and controls the full body."
+    },
+    {
+      "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
+      "title_en": "Has engineering performance review changed in 2026?",
+      "url": "https://news.hada.io/topic?id=39735",
+      "summary": "윌 라슨 등이 합의한 평가 기준과 초기 경력자가 익힐 방법을 정리함. (7점)",
+      "summary_en": "Performance criteria discussed with Will Larson and how early-career engineers can build them."
+    },
+    {
+      "title": "Opus 5.6이 모르는 새 코드 모듈을 통째로 삭제했다",
+      "title_en": "Opus 5.6 deleted a whole code module without my knowing",
+      "url": "https://news.hada.io/topic?id=39746",
+      "summary": "모델의 안전장치 과민 반응으로 코드가 삭제된 경험을 다룬 글임. (6점)",
+      "summary_en": "An account of code being removed, attributed to an over-sensitive model safeguard."
+    },
+    {
+      "title": "6년간 손으로 만든 Ruby 컴파일러를 AI에 맡긴 이유",
+      "title_en": "Why I handed my six-year hand-written Ruby compiler to AI",
+      "url": "https://news.hada.io/topic?id=39730",
+      "summary": "취미로 만든 Ruby AOT 컴파일러 Natalie를 AI에 맡기게 된 과정을 설명함. (5점)",
+      "summary_en": "The author explains why AI now works on Natalie, a Ruby AOT compiler built by hand since 2019."
+    }
+  ]
+}
