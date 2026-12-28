@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-29",
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "요청을 2D 게임 캐릭터·동작·맵, 나아가 브라우저 게임 전체로 만들어 주는 에이전트 스킬 모음임.",
+      "description_en": "Agent skills that turn a request into 2D game art and playable browser games."
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "잡음을 줄여 주는 개인용 AI 뉴스 레이더임.",
+      "description_en": "A personal AI news radar with less noise and more signal."
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "레드팀용 자율 해킹 에이전트임.",
+      "description_en": "Autonomous hacking agent for red teams."
+    },
+    {
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "GPU 가속 시뮬레이션·로보틱스·머신러닝용 파이썬 프레임워크임.",
+      "description_en": "A Python framework for GPU-accelerated simulation, robotics and machine learning."
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "AI 에이전트가 여러 웹 서비스를 API 요금 없이 읽고 검색하게 해 주는 CLI임.",
+      "description_en": "A CLI that lets AI agents read and search many web platforms with no API fees."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "3DGameAgentBench: 바뀌는 게임 요구사항에서 코딩 에이전트 평가",
+      "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "summary": "3D 게임 65개의 사용자 요청 529건을 따라가며 요구 변경까지 반영해 에이전트를 평가함.",
+      "summary_en": "Evaluates coding agents on 529 evolving requests across 65 browser 3D games."
+    },
+    {
+      "title": "RSIBench: AI 에이전트는 자기 하네스를 개선할 수 있는가",
+      "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "summary": "에이전트가 스스로의 하네스를 고쳐 처음 보는 과제에도 성능이 오르는지 재는 벤치마크임.",
+      "summary_en": "Tests whether agents can improve their own harnesses and generalize the gains."
+    },
+    {
+      "title": "스트리밍 공간 추론과 3D 복원을 합친 네이티브 MLLM",
+      "title_en": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "summary": "영상을 한 번 훑으며 공간 질문에 답하고 깊이와 카메라 자세까지 복원하는 Uspace를 제안함.",
+      "summary_en": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one model."
+    },
+    {
+      "title": "Angle-Scheduled Muon: 암묵적 스텝 감쇠를 명시적 일정으로",
+      "title_en": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "summary": "Muon에서 가중치 노름이 커지며 생기는 암묵적 학습률 감쇠를 명시적 일정으로 바꿈.",
+      "summary_en": "Replaces Muon's implicit step decay from weight growth with an explicit angle schedule."
+    },
+    {
+      "title": "Speak, Plan, Switch: 바뀌는 사용자 의도에 따른 로봇 행동",
+      "title_en": "Speak, Plan, Switch: Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "summary": "말로 지시가 바뀔 때 환경 초기화 없이 작업을 전환하는 벤치마크와 하네스를 제안함.",
+      "summary_en": "A benchmark and agent harness for robots switching tasks as spoken intent changes."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "제프리 힌튼, 최신 고성능 AI 모델의 가중치 공개 금지 제안",
+      "title_en": "Geoffrey Hinton proposes banning open weights for frontier models",
+      "url": "https://news.hada.io/topic?id=39888",
+      "summary": "힌튼은 가중치 공개 금지를 주장했고 AWS CEO는 소수 기업 독점도 위험하다고 반박함.",
+      "summary_en": "Hinton calls for a ban on releasing frontier weights; others warn of concentration."
+    },
+    {
+      "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
+      "title_en": "Did Claude Desktop's hidden device check run on your computer?",
+      "url": "https://news.hada.io/topic?id=39892",
+      "summary": "로컬 로그로 기기 검사 모듈의 실행 흔적을 찾는 스크립트를 소개함(해당 글의 주장).",
+      "summary_en": "A script that looks in local logs for traces of a device check module, per the post."
+    },
+    {
+      "title": "DeClaude, 이제 Claude를 떠날 때",
+      "title_en": "DeClaude: time to leave Claude",
+      "url": "https://news.hada.io/topic?id=39889",
+      "summary": "LLM 사전학습 연구 지원 제한에 반발해 구독 해지를 권하는 커뮤니티 운동임.",
+      "summary_en": "A community campaign to cancel Claude over limits on pretraining research help."
+    },
+    {
+      "title": "Lava가 Ansible 공식 레지스트리 침해를 확인",
+      "title_en": "Ansible Galaxy breach confirmed",
+      "url": "https://news.hada.io/topic?id=39887",
+      "summary": "공격자가 제로데이로 Ansible Galaxy 인프라에 침입해 서비스가 중단됨.",
+      "summary_en": "An attacker breached Ansible Galaxy with a zero-day; the service is suspended."
+    },
+    {
+      "title": "OpenSSH 10.7 출시, 양자내성 하이브리드 서명 우선",
+      "title_en": "OpenSSH 10.7 prefers post-quantum hybrid signatures",
+      "url": "https://news.hada.io/topic?id=39875",
+      "summary": "양자내성 서명을 우선하고 많은 보안 버그를 고침.",
+      "summary_en": "Prefers post-quantum hybrid signatures and fixes many security bugs."
+    }
+  ]
+}
