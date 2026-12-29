@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-30",
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "요청을 2D 게임 캐릭터·동작·맵, 브라우저 게임까지 만들어 주는 에이전트 스킬 모음.",
+      "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "레드팀용 자율 해킹 에이전트.",
+      "description_en": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "개인 맞춤 AI 뉴스 레이더.",
+      "description_en": "Your personal AI news radar. Less noise, more signal."
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "에이전트가 트위터·레딧·유튜브·깃허브 등을 API 비용 없이 읽고 검색하게 하는 CLI.",
+      "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub and more with one CLI."
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "사용자와 함께 성장하는 에이전트.",
+      "description_en": "The agent that grows with you"
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "영상 흐름의 공간 추론과 3D 복원을 하나로 합친 멀티모달 모델",
+      "title_en": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "summary": "Uspace는 영상을 한 번 훑으며 MLLM 내부 상태에서 깊이와 카메라 자세를 바로 뽑아냄.",
+      "summary_en": "Uspace decodes per-frame depth and camera pose directly from MLLM hidden states in a single causal pass."
+    },
+    {
+      "title": "LLaDA3.0-Live: 실시간 전이중 음성 대화와 작업 위임",
+      "title_en": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "summary": "끼어들기와 맞장구를 처리하며 검색 등은 뒤에서 위임하는 공개 음성 모델.",
+      "summary_en": "An open-source full-duplex speech-to-speech model that handles interruptions and delegates tasks in the background."
+    },
+    {
+      "title": "말로 바꾸는 사용자 의도를 따르는 로봇 벤치마크와 에이전트",
+      "title_en": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "summary": "환경 초기화 없이 진행 중 작업을 바꾸는 상황을 평가함.",
+      "summary_en": "A benchmark for switching robot tasks by speech without resetting the environment."
+    },
+    {
+      "title": "다중 로봇 조작을 위한 공유 예측 두뇌",
+      "title_en": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "summary": "협응은 공유 두뇌가, 동작 제어는 로봇별 정책이 맡도록 분리함.",
+      "summary_en": "Separates coordination (shared predictive brain) from per-robot control."
+    },
+    {
+      "title": "TerraWeld: 불완전한 생성 시점에서 지속적인 3D 세계 만들기",
+      "title_en": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "summary": "희소한 생성 파노라마로 뼈대를 만들고 세부를 붙여 3D 가우시안 장면을 복원.",
+      "summary_en": "Builds a geometric scaffold from sparse generated panoramas and welds details into 3D Gaussian scenes."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "비밀번호 없이 루트 권한을 얻는 26년 된 glibc 버그",
+      "title_en": "26-year-old glibc local privilege escalation bug",
+      "url": "https://news.hada.io/topic?id=39965",
+      "summary": "연구팀이 Debian 12에서 su의 비밀번호 확인 전에 루트 셸을 얻었다고 보고함(CVE-2026-136270).",
+      "summary_en": "Researchers report gaining a root shell on Debian 12 before su asks for a password."
+    },
+    {
+      "title": "구글, 해킹으로 Gemini 4 일부 코드 유출",
+      "title_en": "Google says Gemini 4 code was copied in a hack",
+      "url": "https://news.hada.io/topic?id=39947",
+      "summary": "외부 공격자가 테스트 환경에서 일부 코드를 복사했다는 내용.",
+      "summary_en": "An outside attacker reportedly copied code from a test environment."
+    },
+    {
+      "title": "Anthropic, 고지 없이 기기 정보를 모으던 Claude 기능 제거",
+      "title_en": "Anthropic removes Claude feature that collected device data without notice",
+      "url": "https://news.hada.io/topic?id=39945",
+      "summary": "Claude Desktop의 Umber Finch 모듈이 제거됨(해당 글의 내용).",
+      "summary_en": "The Umber Finch module was removed from Claude Desktop, per the post."
+    },
+    {
+      "title": "2.6GB Marlin-4B, 자체 평가에서 Gemma 3 12B 앞서",
+      "title_en": "2.6 GB Marlin-4B beats Gemma 3 12B on its own benchmarks",
+      "url": "https://news.hada.io/topic?id=39958",
+      "summary": "Qwen3.5-4B 기반 4비트 모델 가중치 공개, 수치는 개발사 자체 측정.",
+      "summary_en": "A 4-bit model based on Qwen3.5-4B; scores are self-reported."
+    },
+    {
+      "title": "바이브 코딩 프로젝트는 오픈소스라도 믿지 말라",
+      "title_en": "Do not trust vibe-coded projects just because they are open source",
+      "url": "https://news.hada.io/topic?id=39962",
+      "summary": "코드가 공개돼도 누가 검토했다는 보장은 없다는 주장.",
+      "summary_en": "Open code is no guarantee that anyone has reviewed it."
+    }
+  ]
+}
