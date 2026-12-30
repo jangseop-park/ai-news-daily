@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-31",
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "요청을 2D 게임 캐릭터·동작·맵, 브라우저 게임까지 만들어 주는 에이전트 스킬 모음.",
+      "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and whole browser games."
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "레드팀용 자율 해킹 에이전트.",
+      "description_en": "Autonomous Hacking Agent for Red Team."
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "사용자와 함께 성장하는 에이전트.",
+      "description_en": "The agent that grows with you."
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "AI 에이전트용 지문 위장 브라우저(크로미움 기반, 프로필 격리).",
+      "description_en": "Open-source anti-detect fingerprint browser on patched Chromium for AI agents."
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "다국어 음성 생성과 목소리 설계·복제를 하는 TTS 모델 VoxCPM2.",
+      "description_en": "VoxCPM2: tokenizer-free TTS for multilingual speech, voice design and cloning."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "에이전트가 모델 가중치를 직접 고칠 수 있다면",
+      "title_en": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "summary": "코딩 에이전트의 가중치 직접 편집은 추론 향상에는 어려웠고 응답 형식 제어·학습 결함 복구에는 더 성공적이었음.",
+      "summary_en": "Coding agents editing weights struggled to improve reasoning but did better at format control and repairing training faults."
+    },
+    {
+      "title": "HandCrafter: 단일 영상에서 3D 손 동작 복원",
+      "title_en": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "summary": "다시점 영상 생성으로 가려진 손의 시점을 보완해 3D 동작을 복원함.",
+      "summary_en": "Synthesizes complementary views to recover occluded 3D hand motion from monocular video."
+    },
+    {
+      "title": "HyperCLOVA X OMNI: 실서비스용 에이전트 모델",
+      "title_en": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "summary": "글·이미지·영상·음성을 받는 모델로, 자체 한국 웹 에이전트 평가에서 88.3% 완료.",
+      "summary_en": "Multimodal agent model completing 88.3% of its in-house Korean web agent benchmark."
+    },
+    {
+      "title": "PixelWorld: 픽셀 프로그래밍으로 물리 일관성 있는 영상 생성",
+      "title_en": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "summary": "LLM이 장면과 물리를 코드로 짜서 RGB 프레임을 직접 출력함.",
+      "summary_en": "An LLM writes code that models the scene and physics and outputs RGB frames directly."
+    },
+    {
+      "title": "궤적 하나로 여러 환경의 로봇 데이터 만들기",
+      "title_en": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "summary": "생성 영상을 선별해 동작과 안 맞는 영상 비율을 23.9%에서 3.3%로 줄임.",
+      "summary_en": "Screening re-rendered robot videos cut action-incompatible ones from an estimated 23.9% to 3.3%."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "SpaceX가 Anthropic의 AI로 Grok을 훈련하다 들킨 경위",
+      "title_en": "How SpaceX was caught training Grok with Anthropic models",
+      "url": "https://news.hada.io/topic?id=40026",
+      "summary": "뉴욕타임스 보도: SpaceX가 1년 넘게 Anthropic 모델 답변으로 Grok을 개선했다는 내용.",
+      "summary_en": "NYT reports SpaceX used Anthropic model outputs to improve Grok for over a year."
+    },
+    {
+      "title": "신경망 없이 ImageNet에서 AlexNet을 이긴 코드",
+      "title_en": "Code without neural networks beats AlexNet on ImageNet",
+      "url": "https://news.hada.io/topic?id=40015",
+      "summary": "코딩 에이전트가 쓴 분류기가 ImageNet Top-1 66.0%를 기록.",
+      "summary_en": "A classifier written by a coding agent reached 66.0% top-1 on ImageNet."
+    },
+    {
+      "title": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
+      "title_en": "Developers who delegate coding to AI are getting rusty",
+      "url": "https://news.hada.io/topic?id=40025",
+      "summary": "에이전트로 속도는 높였지만 직접 구현 능력이 줄었다는 경험담.",
+      "summary_en": "A developer says agents boosted speed but eroded hands-on skills."
+    },
+    {
+      "title": "웹 브라우저 Ladybird, Windows용 알파 출시",
+      "title_en": "Ladybird browser releases Windows alpha",
+      "url": "https://news.hada.io/topic?id=40021",
+      "summary": "Windows x64용 알파 빌드 배포를 시작.",
+      "summary_en": "Alpha builds for Windows x64 are now available."
+    },
+    {
+      "title": "캘리포니아, 챗봇 대신 사람과 상담할 권리 보장",
+      "title_en": "California guarantees a right to talk to a human",
+      "url": "https://news.hada.io/topic?id=40020",
+      "summary": "2027년 1월 1일부터 대기업은 요청 시 사람 상담을 제공해야 함.",
+      "summary_en": "From 2027-01-01 large companies must offer a human agent on request."
+    }
+  ]
+}
