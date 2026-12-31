@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-01",
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "요청을 2D 게임 캐릭터·동작·맵, 브라우저 게임까지 만들어 주는 에이전트 스킬 모음.",
+      "description_en": "Agent skills that turn a request into 2D game art and browser games."
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "PDF·오피스 문서를 LLM 용 마크다운/JSON 으로 바꾸는 도구.",
+      "description_en": "Transforms PDFs and Office docs into LLM-ready markdown/JSON."
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "사용자명 하나로 3만 개 사이트에서 계정 정보를 모으는 도구.",
+      "description_en": "Collects a dossier on a person by username from 30K websites."
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "조사·코딩·창작을 하는 장시간 작업용 에이전트 하네스.",
+      "description_en": "Long-horizon SuperAgent harness that researches, codes and creates."
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "보고 듣고 말하면서 동시에 생각하고 행동하는 모델.",
+      "description_en": "See, listen, and speak while thinking and acting."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "WoRV-0: 기억하고 추론하는 로봇 제어 모델",
+      "title_en": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "summary": "시뮬레이션에서 학습한 9B 모델이 안 보이는 정보를 기억하고 규칙을 추론해 로봇을 제어함.",
+      "summary_en": "A 9B VLM trained in simulation remembers, reasons and controls robots."
+    },
+    {
+      "title": "SkyCUA: 실시간 컴퓨터 사용 에이전트",
+      "title_en": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "summary": "빠른 직접 예측과 느린 추론을 함께 써 클릭마다 생기는 지연을 줄임.",
+      "summary_en": "Dual-speed framework combining direct action prediction with explicit reasoning."
+    },
+    {
+      "title": "Youtu-VL-GUI: 작은 GUI 전용 에이전트",
+      "title_en": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "summary": "화면·마우스·키보드만으로 macOS·Windows·Ubuntu 를 조작하는 공개 소형 모델.",
+      "summary_en": "Open compact agent controlling desktops through screenshots, mouse and keyboard only."
+    },
+    {
+      "title": "R-DiT: 재귀 확산 트랜스포머",
+      "title_en": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "summary": "공유 블록을 반복해 파라미터를 크게 늘리지 않고 계산 깊이를 키움.",
+      "summary_en": "Adds recursion depth as a compute-scaling axis via shared Transformer blocks."
+    },
+    {
+      "title": "선화 중간 프레임을 위한 움직임 대응 학습",
+      "title_en": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "summary": "키프레임 사이의 선화를 깨끗한 선을 유지하며 생성함.",
+      "summary_en": "Generates line-art inbetweens while preserving strokes and contours."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "4명이 60일 만에 만든 2.66조 매개변수 모델 공개",
+      "title_en": "River AI releases a 2.66T-parameter model built by 4 people in 60 days",
+      "url": "https://news.hada.io/topic?id=40095",
+      "summary": "River AI 가 River-1-Base 전체 가중치를 공개했고 학습 비용은 약 750만 달러로 환산됨.",
+      "summary_en": "River-1-Base weights released; training estimated at about $7.5M."
+    },
+    {
+      "title": "M4 맥 로컬 추론, 간단한 코딩엔 충분",
+      "title_en": "Local inference on an M4 Mac is good enough for simple coding",
+      "url": "https://news.hada.io/topic?id=40093",
+      "summary": "24GB M4 맥 미니에서 Qwen3.6-35B 양자화 모델이 초당 70~80토큰.",
+      "summary_en": "A quantized Qwen3.6-35B ran at 70-80 tokens/s on a 24GB M4 Mac mini."
+    },
+    {
+      "title": "AI 코딩 도구는 통계를 꺼도 고정 식별자를 보낸다",
+      "title_en": "AI coding tools send persistent identifiers even with telemetry off",
+      "url": "https://news.hada.io/topic?id=40089",
+      "summary": "Codex CLI·Claude Code 등의 요청에 설치 환경을 연결할 수 있는 식별자가 포함된다는 분석.",
+      "summary_en": "Analysis says requests carry identifiers that can link a single installation."
+    },
+    {
+      "title": "캘리포니아, 숨은 워터마크 없는 생성 AI 배포 금지",
+      "title_en": "California bans distributing generative AI tools without latent watermarks",
+      "url": "https://news.hada.io/topic?id=40087",
+      "summary": "2027년 1월 1일부터 무료·오픈소스 이미지·영상·음성 생성 모델에도 적용.",
+      "summary_en": "From 2027-01-01 it also covers free and open-source image, video and audio generators."
+    },
+    {
+      "title": "AI 공격 도구 ARTEX 의 로그 흔적과 대응법",
+      "title_en": "Traces the AI attack tool ARTEX leaves in logs, and how to respond",
+      "url": "https://news.hada.io/topic?id=40097",
+      "summary": "에이전트 침투 도구가 실제 침입에 악용되며, 요청 순서와 간격 패턴이 탐지 단서.",
+      "summary_en": "The agentic pentest tool is being abused; request order and timing help detection."
+    }
+  ]
+}
