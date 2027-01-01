@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "github_trending": [
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "LLM·확산 모델을 로컬에서 학습하고 실행하는 도구.",
+      "description_en": "Run and train LLMs and diffusion models locally."
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "공개 모델로 음성 에이전트를 만드는 도구.",
+      "description_en": "Build voice agents with open-source models."
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "에이전트 스킬·플러그인을 품질·보안·실제 동작으로 평가하는 틀.",
+      "description_en": "Evaluates agent skills and plugins with quality gates, security scanning and live agent tests."
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "다국어 음성 합성·목소리 설계·복제를 하는 토크나이저 없는 TTS.",
+      "description_en": "Tokenizer-free TTS for multilingual speech, voice design and cloning."
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "description": "프롬프트 대신 코드로 언어 모델을 프로그래밍하는 프레임워크.",
+      "description_en": "The framework for programming, not prompting, language models."
+    }
+  ],
+  "huggingface": [
+    {
+      "title": "DreamOne: 영상만으로 상상해 스스로 나아지는 월드·액션 모델",
+      "title_en": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "summary": "성공하는 미래 영상을 상상하도록 적응시켜 처음 보는 로봇 작업의 행동 예측을 개선함.",
+      "summary_en": "Adapts world-action models by imagining successful video futures to improve actions on unseen tasks."
+    },
+    {
+      "title": "실패를 다시 재생해 배우는 로봇",
+      "title_en": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "summary": "실패한 시도를 다시 돌려 실수 전 예방과 실수 직후 회복 행동을 학습함.",
+      "summary_en": "Replays failed trials with proactive and reactive takeovers to teach prevention and recovery."
+    },
+    {
+      "title": "ABForge: LLM 이 통제된 제거 실험을 설계하도록",
+      "title_en": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "summary": "무엇을 검증할지와 어떻게 통제 비교할지를 학습시키는 후처리 학습 틀.",
+      "summary_en": "Post-training for choosing ablation targets and designing controlled comparisons."
+    },
+    {
+      "title": "Reflex-RUA: 빠르고 저렴한 로봇 사용 에이전트",
+      "title_en": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "summary": "큰 비전 모델 호출을 줄이고 빠른 행동 정책과 함께 써 실행 시간과 비용을 낮춤.",
+      "summary_en": "Cuts large-VLM calls by pairing it with fast action policies."
+    },
+    {
+      "title": "AI 에이전트의 질문은 묻는 것인가, 확인받는 것인가",
+      "title_en": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://huggingface.co/papers/2612.49042",
+      "summary": "에이전트의 객관식 확인 질문 21,289건에 사람이 어떻게 답하는지 분석함.",
+      "summary_en": "Studies how people answer 21,289 clarifying questions asked by agents."
+    }
+  ],
+  "geeknews": [
+    {
+      "title": "사티아 나델라: AI 시대는 지금 사람들에게도 황금기일까",
+      "title_en": "Satya Nadella: will the AI era feel like a golden age to those living it?",
+      "url": "https://news.hada.io/topic?id=40110",
+      "summary": "훗날 황금기로 불릴 시대를 당대 사람들도 그렇게 느낄지 묻는 글.",
+      "summary_en": "Nadella asks whether people living through the AI era will feel it is a golden age."
+    },
+    {
+      "title": "LLM 은 다음 토큰을 어떻게 예측할까",
+      "title_en": "How LLMs predict the next token, visualized",
+      "url": "https://news.hada.io/topic?id=40022",
+      "summary": "토큰화부터 다음 토큰 선택까지를 인터랙티브 시각화로 설명함.",
+      "summary_en": "An interactive walkthrough from tokenization to next-token selection."
+    },
+    {
+      "title": "AI 가 일을 자동화한 뒤 사람은 무엇을 할까",
+      "title_en": "What will people do after AI automates work?",
+      "url": "https://news.hada.io/topic?id=40113",
+      "summary": "Every 가 창업자·개발자·연구자 등 102명에게 2027년 전망을 물음.",
+      "summary_en": "Every asked 102 founders, developers and researchers for their 2027 outlook."
+    },
+    {
+      "title": "샘 올트먼의 2027년 전망",
+      "title_en": "Sam Altman's outlook for 2027",
+      "url": "https://news.hada.io/topic?id=40112",
+      "summary": "한 팀이 몇 년 걸릴 일을 혼자 AI 와 주말에 해낼 수 있을 것이라는 전망.",
+      "summary_en": "Predicts one person with AI could do in a weekend what took a team years."
+    },
+    {
+      "title": "AI 스팸봇을 속여 960달러를 가져온 이야기",
+      "title_en": "Tricking an AI spambot out of $960",
+      "url": "https://news.hada.io/topic?id=40084",
+      "summary": "페디버스의 AI 스팸봇과 대화해 암호화폐를 옮기게 한 사례로, 에이전트 보안 허점을 보여 줌.",
+      "summary_en": "A spambot was talked into sending about $960 in crypto, exposing agent security gaps."
+    }
+  ]
+}
